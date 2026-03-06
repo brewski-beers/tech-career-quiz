@@ -6,3 +6,8 @@ dist/
 .firebase/
 *.log
 .DS_Store
+
+# Test output
+coverage/
+playwright-report/
+test-results/
